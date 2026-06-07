@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Handle Errors in JS</title>
+</head>
+
+<body>
+
+    <h1>Handle Errors in JavaScript</h1>
+
+    <p>Click the button to generate an error.</p>
+
+    <button onclick="showError()">Show Error</button>
+
+    <p id="result"></p>
+
+    <script>
+
+        function showError() {
+
+            try {
+
+                // Creating an error intentionally //
+                unknownVariable;
+
+            }
+
+            catch (err) {
+
+                document.getElementById("result").innerHTML =
+                    "Error Message: " + err.message;
+
+            }
+
+        }
+
+    </script>
+
+</body>
+
+</html>
